@@ -54,7 +54,7 @@ export default function DashboardScreen({ state, tasks, collections, refreshing,
 
         <View style={styles.zoneStrip}>
           <View style={styles.zoneIcon}><Icon name="navigate" size={16} color={colors.brand} /></View>
-          <View style={styles.zoneCopy}><Text style={styles.zoneLabel}>ASSIGNED AREA</Text><Text style={styles.zoneValue} numberOfLines={1}>{state.profile?.assigned_zone || state.profile?.city_name || 'No area assigned'}</Text></View>
+          <View style={styles.zoneCopy}><Text style={styles.zoneLabel}>ASSIGNED CITY</Text><Text style={styles.zoneValue} numberOfLines={1}>{state.profile?.city_name || 'No city assigned'}</Text></View>
           <View style={styles.liveDot} /><Text style={styles.liveText}>Live</Text>
         </View>
 

@@ -13,7 +13,7 @@
       "softwareKeyboardLayoutMode": "resize",
       "adaptiveIcon": {
         "foregroundImage": "./assets/saylani-launcher.png",
-        "backgroundColor": "#8cc63e"
+        "backgroundColor": "#FFFFFF"
       }
     },
     "ios": {

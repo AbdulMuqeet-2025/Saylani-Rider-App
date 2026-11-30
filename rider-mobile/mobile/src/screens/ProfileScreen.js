@@ -11,7 +11,7 @@ const PROFILE_FIELDS = [
   ['mail-outline', 'Work email', 'email'],
   ['call-outline', 'Phone', 'phone'],
   ['business-outline', 'City', 'city_name'],
-  ['navigate-outline', 'Assigned area', 'assigned_zone'],
+  ['navigate-outline', 'Assigned City', 'city_name'],
   ['shield-checkmark-outline', 'Employment status', 'employment_status'],
 ];
 
