@@ -1,7 +1,11 @@
 import * as SecureStore from 'expo-secure-store';
 import { mapFieldVisitLog, parsePkrAmount } from './utils/collection-history';
 
-const API_URL = (process.env.EXPO_PUBLIC_API_URL || '').trim().replace(/\/$/, '');
+const API_URL = (
+  process.env.EXPO_PUBLIC_API_URL ||
+  process.env.EXPO_PUBLIC_API_URL_APP ||
+  ''
+).trim().replace(/\/$/, '');
 const TOKEN_KEY = 'saylani-native-session';
 let refreshFlight = null;
 let sessionEpoch = 0;
